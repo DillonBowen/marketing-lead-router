@@ -254,11 +254,7 @@ Contributions welcome. Suggested flow:
 2. Add or update scripts, the canonical sheet template, or docs.
 3. Open a PR describing changes and testing steps.
 
-If you want, I can add a PR checklist or sample Apps Script functions for:
 
-* request validation (HMAC / token)
-* normalization helpers (email, phone)
-* owner-routing mapping (by campaign/source)
 
 ---
 
