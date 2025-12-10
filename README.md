@@ -118,7 +118,9 @@ graph TD
     G -- Reporting --> J
 ```
 
-> **Tip:** Keep your diagram(s) alongside this README (e.g., `assets/architecture.png`) for easy reference.
+## Diagram(s) included alongside this README  for reference.
+`assets_architecture_simple.png` 
+`assets_architecture_expanded.png`
 
 ---
 
