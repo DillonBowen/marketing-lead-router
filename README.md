@@ -69,13 +69,13 @@ This project provides a robust, deployable stack for automated lead capture, int
 ### Simplified Flow
 
 ```mermaid
-graph TD
-    A[Lead Sources (Forms, Ads)] --> B(Zapier / Make)
-    B --> C(Google Apps Script Webhook)
-    C --> D[Canonical Google Sheet (Database)]
-    D -- Automated Logic --> E{Tagging & Normalization}
-    E --> F[Route to Campaign / Owner]
-    F -- Notification Trigger --> G[Sales / Marketing Team]
+flowchart TD
+    A["Lead Sources (Forms, Ads)"] --> B["Zapier / Make"]
+    B --> C["Google Apps Script Webhook"]
+    C --> D["Canonical Google Sheet (Database)"]
+    D -- "Automated Logic" --> E{"Tagging & Normalization"}
+    E --> F["Route to Campaign / Owner"]
+    F -- "Notification Trigger" --> G["Sales / Marketing Team"]
 ```
 
 ### Expanded Architecture
@@ -102,9 +102,9 @@ graph TD
     end
 
     subgraph "Outputs"
-        H[Campaign A (Owner Notification)]
-        I[Campaign B (Owner Notification)]
-        J[Reporting Dashboard (Looker Studio)]
+        H[Campaign A - Owner Notification]
+        I[Campaign B - Owner Notification]
+        J[Reporting Dashboard - Looker Studio]
     end
 
     A --> D
